@@ -1,0 +1,11 @@
+{
+  "appId": "com.sidtv.app",
+  "appName": "SIDTV",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

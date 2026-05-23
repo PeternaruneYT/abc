@@ -1,0 +1,78 @@
+================================================================
+  SIDTV - GERAR APK SEM INSTALAR NADA (GitHub Actions)
+================================================================
+
+Você NÃO precisa de Android Studio, JDK, SDK ou nada no seu PC.
+O GitHub compila o APK pra você, de graça, e você só baixa.
+
+----------------------------------------------------------------
+PASSO 1 — Coloque seus arquivos
+----------------------------------------------------------------
+Extraia o conteúdo do seu sidtv_v3_offline.zip dentro da pasta:
+   www/
+(deve ter o www/index.html no final)
+
+----------------------------------------------------------------
+PASSO 2 — Crie uma conta no GitHub (se não tiver)
+----------------------------------------------------------------
+https://github.com/signup  (gratuito)
+
+----------------------------------------------------------------
+PASSO 3 — Crie um repositório novo
+----------------------------------------------------------------
+1. https://github.com/new
+2. Nome: sidtv  (ou o que quiser)
+3. Pode ser Private
+4. NÃO marque "Add a README"
+5. Clique em "Create repository"
+
+----------------------------------------------------------------
+PASSO 4 — Faça upload da pasta
+----------------------------------------------------------------
+Opção A (mais fácil, pelo navegador):
+1. Na página do repo recém-criado, clique em
+   "uploading an existing file"
+2. Arraste TODOS os arquivos e pastas DE DENTRO desta pasta
+   (incluindo a pasta oculta .github — se não aparecer,
+    no Windows: Exibir > Itens Ocultos)
+3. Clique em "Commit changes"
+
+Opção B (Git pelo terminal):
+   git init
+   git add .
+   git commit -m "first"
+   git branch -M main
+   git remote add origin https://github.com/SEU_USUARIO/sidtv.git
+   git push -u origin main
+
+----------------------------------------------------------------
+PASSO 5 — Aguarde o GitHub compilar
+----------------------------------------------------------------
+1. Na página do repo, clique na aba "Actions"
+2. Você verá "Build SIDTV APK" rodando (bolinha amarela)
+3. Espere ~5 minutos até ficar verde ✓
+
+----------------------------------------------------------------
+PASSO 6 — Baixe o APK
+----------------------------------------------------------------
+1. Clique no build que terminou (verde)
+2. Role até o final, em "Artifacts"
+3. Clique em "sidtv-debug-apk" pra baixar
+4. Extraia o zip — dentro está o app-debug.apk
+5. Mande pro seu celular e instale
+   (ative "Fontes desconhecidas" nas configurações)
+
+================================================================
+  PRONTO! APK 100% offline, sem servidor, sem ads, sem
+  marca d'água, sem Android Studio.
+================================================================
+
+OBSERVAÇÕES:
+- Toda vez que você atualizar os arquivos no GitHub,
+  ele recompila o APK automaticamente.
+- O APK gerado é "debug" — instala normal no seu celular.
+  Pra publicar na Play Store precisaria de uma versão
+  assinada (signed release), que dá pra adicionar depois.
+- O GitHub Actions é grátis pra repositórios públicos e
+  dá 2.000 minutos/mês grátis pra privados (muito mais
+  que você vai usar).
